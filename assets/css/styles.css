@@ -1,0 +1,120 @@
+:root{
+  --bg:#f8efe6;
+  --accent:#d9534f;
+  --text:#111;
+  --card-bg:#fff;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+
+.site-header{background:transparent;padding:16px 0}
+.logo{font-weight:700;margin:0;display:inline-block}
+.top-nav{float:right}
+.top-nav a{margin-left:16px;text-decoration:none;color:var(--text)}
+
+.hero{padding:24px 0}
+.hero h2{font-size:2rem;margin:0 0 8px}
+.sub{color:#444;margin:0 0 20px}
+
+.grid-covers{
+  display:grid;
+  gap:18px;
+  grid-template-columns:repeat(1,1fr);
+  margin-bottom:40px;
+}
+
+@media(min-width:640px){
+  .grid-covers{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:1024px){
+  .grid-covers{grid-template-columns:repeat(4,1fr)}
+}
+
+.card{
+  background:var(--card-bg);
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.card a{color:inherit;text-decoration:none;display:flex;flex-direction:column;height:100%}
+.card img{width:100%;height:220px;object-fit:cover;display:block}
+.card-text{padding:14px}
+.card-text h3{margin:0 0 6px;font-size:1.1rem}
+.card-text p{margin:0;color:#555;font-size:0.95rem}
+
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(0,0,0,0.12)}
+
+.site-footer{padding:20px 0;text-align:center;color:#666;border-top:1px solid rgba(0,0,0,0.04)}
+
+.texto-caixa {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  line-height: 1.6;
+}
+
+.livro-header {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.livro-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.livro-header img {
+  width: 260px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.galeria-ilustracoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+.galeria-ilustracoes img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.galeria-ilustracoes img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+.texto-caixa {
+  line-height: 1.8; 
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+a {
+  color: #3ac484; /* um tom de dourado suave, combina com seu fundo */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #3ac484;
+}
